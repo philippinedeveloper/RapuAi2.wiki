@@ -4,7 +4,9 @@ Rapu is an extension that uses the power of Java Reflection to copy every compon
 
 # What is Java Reflection?
 
-Java Reflection is a class made by Java, that access classes, methods (purple blocks, green blocks & yellow blocks), fields (variables of class) & even create instances of every component in the MIT AI2 Library. 
+Java Reflection is a class made by Java, that access classes, methods (purple blocks, green blocks & yellow blocks), fields (variables of class) & even create instances of every component in the MIT AI2 Library.
+
+Unfortunately, Rapu only creates instances but there is 1 way to set properties for it 
 
 # How to copy a component using Rapu:
 
