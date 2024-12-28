@@ -1,6 +1,6 @@
 # What is Rapu?
 
-Rapu is an extension that uses the power of Java Reflection to copy every components shown on-screen. 
+Rapu is an extension that uses the power of Java Reflection to copy every components shown on-screen, It could also create instances of components in MIT AI2 Library, just like the DynamicComponents extension using the `Create` block
 
 # What is Java Reflection?
 
