@@ -8,6 +8,18 @@ Java Reflection is a class made by Java, that access classes, methods (purple bl
 
 Unfortunately, Rapu only creates instances but there is 1 way to set properties for it 
 
+# News
+
+Rapu now has the features you promised!
+
+<img src="https://raw.githubusercontent.com/bextdev/Rapu/refs/heads/main/assets/GetComponentByNameBlock.png">
+
+
+<img src="https://raw.githubusercontent.com/bextdev/Rapu/refs/heads/main/assets/MoveBlock.png">
+
+
+<img src="https://raw.githubusercontent.com/bextdev/Rapu/refs/heads/main/assets/CreateBlock.png">
+
 # How to copy a component using Rapu:
 
 Copying a component in Rapu is very simple!
@@ -15,10 +27,6 @@ Copying a component in Rapu is very simple!
 ![](https://raw.githubusercontent.com/bextdev/Rapu/refs/heads/main/assets/howtouserapu.png)
 
 Just drag `Button1.Click()` then drag `Rapu1.Create` then drag `VerticalArrangement1` to it, Then Rapu will do the rest (copy the components) for you :)
-
-# New features soon available in Rapu V1.1:
-
-Rapu is going to have new block: Create, Remove & Move. The original create is going to change its name to Copy.
 
 # Difference between the upcoming feature Create and the Create block.
 
