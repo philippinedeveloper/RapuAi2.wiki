@@ -16,7 +16,7 @@ Just drag `Button1.Click()` then drag `Rapu1.Create` then drag `VerticalArrangem
 
 # New features soon available in Rapu V1.1:
 
-Rapu is going to have new block: Create. The original create is going to change its name to Copy.
+Rapu is going to have new block: Create, Remove, RemoveAll, Move & MoveAll The original create is going to change its name to Copy.
 
 # Difference between the upcoming feature Create and the Create block.
 
