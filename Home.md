@@ -22,6 +22,10 @@ Rapu is going to have new blocks: Remove, RemoveAll, Move, SetProperty & Create.
 
 Rapu's Create block (V1) is for copying every component on-screen, while Create (V1.1) is for creating components.
 
+# Download Link
+
+[Download Rapu.aix](https://github.com/bextdev/Rapu/raw/refs/heads/main/aix/ph.bxtdev.Rapu.aix)
+
 # Credits
 Kumaraswamy - Creator of Itoo
 YusufCihan - Creator of DynamicComponents
