@@ -8,7 +8,7 @@ Java Reflection is a class made by Java, that access classes, methods (purple bl
 
 Unfortunately, Rapu doesn't copy every component shown on screen as expected (What it means is Rapu copies in a way that no one expects). How? You see, both Rapu & DynamicComponents doesn't support setting properties for their "Reflection-created components", both extensions create instances of the component. 
 
-# News
+# News (Your Favorite Blocks)
 
 Rapu now has the features you promised!
 
@@ -23,6 +23,18 @@ Rapu now has the features you promised!
 
 <img src="https://raw.githubusercontent.com/bextdev/Rapu/refs/heads/main/assets/RemoveBlock.png">
 
+
+# How to Set Property/Enable Click Listener
+
+To set property/enable click listener, You must type the component name you want to set property/enable click listener on
+
+The Correct Way (✅):
+
+<img src="https://raw.githubusercontent.com/bextdev/Rapu/refs/heads/main/assets/correctWay.png">
+
+The Wrong Way (❌):
+
+<img src="https://raw.githubusercontent.com/bextdev/Rapu/refs/heads/main/assets/wrongway.png">
 
 # How to copy a component using Rapu:
 
