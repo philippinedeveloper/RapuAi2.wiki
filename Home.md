@@ -1,12 +1,12 @@
 # What is Rapu?
 
-Rapu is an extension that uses the power of Java Reflection to copy every components shown on-screen, It could also create instances of components in MIT AI2 Library, just like the DynamicComponents extension using the `Create` block
+Rapu is an extension that uses the power of Java Reflection to copy every components shown on-screen. Can Rapu dynamically create components in the AI2 Distribution just like the DynamicComponents extension? Yes, Rapu can, Rapu can create any component available in the AI2 Distribution using the `Create` block. 
 
 # What is Java Reflection?
 
-Java Reflection is a class made by Java, that access classes, methods (purple blocks, green blocks & yellow blocks), fields (variables of class) & even create instances of every component in the MIT AI2 Library.
+Java Reflection is a class made by Java, that access classes, methods (purple blocks, green blocks & yellow blocks), fields (variables of class).
 
-Unfortunately, Rapu only creates instances but there is 1 way to set properties for it 
+Unfortunately, Rapu doesn't copy every component shown on screen as expected (What it means is Rapu copies in a way that no one expects). How? You see, both Rapu & DynamicComponents doesn't support setting properties for their "Reflection-created components", both extensions create instances of the component. 
 
 # News
 
