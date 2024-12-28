@@ -28,10 +28,6 @@ Copying a component in Rapu is very simple! (Image here using V1 of extension)
 
 Just drag `Button1.Click()` then drag `Rapu1.Copy` then drag `VerticalArrangement1` to it also drag `id number (variable)` to id, Then Rapu will do the rest (copy the components) for you :)
 
-# Difference between the upcoming feature Create and the Create block.
-
-Rapu's Create block (V1) is for copying every component on-screen, while Create (V1.1) is for creating components.
-
 # Download Link
 
 [Download Rapu.aix](https://github.com/bextdev/Rapu/raw/refs/heads/main/aix/ph.bxtdev.Rapu.aix)
