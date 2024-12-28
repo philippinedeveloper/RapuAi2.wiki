@@ -6,7 +6,7 @@ Rapu is an extension that uses the power of Java Reflection to copy every compon
 
 Java Reflection is a class made by Java, that access classes, methods (purple blocks, green blocks & yellow blocks), fields (variables of class).
 
-Unfortunately, Rapu doesn't copy every component shown on screen as expected (What it means is Rapu copies in a way that no one expects). How? It just has a list/dictionary of all components then get component's class because the component's class is the value and when you click Copy button. It's just a blank version of all components visible in your screen.
+Unfortunately, Rapu doesn't copy every component shown on screen as expected (What it means is Rapu copies in a way that no one expects). How? It has a list/dictionary of all components then get component's class. Since the component's class is the value and when you click Copy button. It copies all components shown on screen **but** It's just a blank version of all components visible in your screen.
 
 # News (Your Favorite Blocks)
 
