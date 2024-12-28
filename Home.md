@@ -20,6 +20,10 @@ Rapu now has the features you promised!
 
 <img src="https://raw.githubusercontent.com/bextdev/Rapu/refs/heads/main/assets/CreateBlock.png">
 
+
+<img src="https://raw.githubusercontent.com/bextdev/Rapu/refs/heads/main/assets/RemoveBlock.png">
+
+
 # How to copy a component using Rapu:
 
 Copying a component in Rapu is very simple! (Image here using V1 of extension)
