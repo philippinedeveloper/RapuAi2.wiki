@@ -1,3 +1,11 @@
+# What is Rapu?
+
+Rapu is an extension that uses the power of Java Reflection to copy every components shown on-screen. 
+
+# What is Java Reflection?
+
+Java Reflection is a class made by Java, that access classes, methods (purple blocks, green blocks & yellow blocks), fields (variables of class) & even create instances of every component in the MIT AI2 Library. 
+
 # How to copy a component using Rapu:
 
 Copying a component in Rapu is very simple!
@@ -8,8 +16,12 @@ Just drag `Button1.Click()` then drag `Rapu1.Create` then drag `VerticalArrangem
 
 # New features soon available in Rapu V1.1:
 
-Rapu is going to have new blocks: Remove, RemoveAll, Move, SetProperty & Create. The original create is going to change its name to Copy
+Rapu is going to have new blocks: Remove, RemoveAll, Move, SetProperty & Create. The original create is going to change its name to Copy. You could also use IDs for all Reflection-created components.
 
 # Difference between the upcoming feature Create and the Create block.
 
 Rapu's Create block (V1) is for copying every component on-screen, while Create (V1.1) is for creating components.
+
+# Credits
+Kumaraswamy - Creator of Itoo
+YusufCihan - Creator of DynamicComponents
