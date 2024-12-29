@@ -1,4 +1,4 @@
-## Rapu V2.0.0 is here! 🎉
+# Rapu V2.0.0 is here! 🎉
 
 # What is Rapu?
 
