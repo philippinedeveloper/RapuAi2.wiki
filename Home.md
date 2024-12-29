@@ -1,3 +1,5 @@
+## Rapu V2.0.0 is here! 🎉
+
 # What is Rapu?
 
 Rapu is an extension that uses the power of Java Reflection to copy every components shown on-screen. Can Rapu dynamically create components in the AI2 Distribution just like the DynamicComponents extension? Yes, Rapu can, Rapu can create any component available in the AI2 Distribution using the `Create` block, Rapu indeed also has functions like ClickListener & ListComponents.
@@ -12,19 +14,7 @@ Issue solved in V1.5, You can use the GetComponent block for the Copy method to 
 
 # News (Your Favorite Blocks)
 
-Rapu now has the features you promised!
-
-<img src="https://raw.githubusercontent.com/bextdev/Rapu/refs/heads/main/assets/GetComponentByNameBlock.png">
-
-
-<img src="https://raw.githubusercontent.com/bextdev/Rapu/refs/heads/main/assets/MoveBlock.png">
-
-
-<img src="https://raw.githubusercontent.com/bextdev/Rapu/refs/heads/main/assets/CreateBlock.png">
-
-
-<img src="https://raw.githubusercontent.com/bextdev/Rapu/refs/heads/main/assets/RemoveBlock.png">
-
+## Rapu V2.0.0 is here! 🎉
 
 # How to Set Property/Enable Click Listener
 
