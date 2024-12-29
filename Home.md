@@ -1,5 +1,7 @@
 # Rapu V2.0.0 is here! 🎉
 
+Over 20 revisions of Rapu wiki, 7 versions of Rapu & Over 40 commits of the Rapu github repository in 1 day!
+
 # What is Rapu?
 
 Rapu is an extension that uses the power of Java Reflection to copy every components shown on-screen. Can Rapu dynamically create components in the AI2 Distribution just like the DynamicComponents extension? Yes, Rapu can, Rapu can create any component available in the AI2 Distribution using the `Create` block, Rapu indeed also has functions like ClickListener & ListComponents.
