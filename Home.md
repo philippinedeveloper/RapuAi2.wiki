@@ -56,6 +56,6 @@ Gordon Lu - Creator of ComponentUtil - RotationX, RotationY, and etc. blocks
 
 Kevin Kun - Creator of CompCreator, DragAndDropAlt - Inspired me to develop the listeners (although Focus listener drew inspiration of Gordon's ComponentUtil), GetParent & GetChildren, and EnableDragAndDrop.
 
-Other contributors that help Gordon (Salman, Aquib, Srikar, Cttricks, Nishyanth & Mohamed ( Creator of the extension Gordon's ComponentUtil & RepositioningTools draw inspiration of) ) - RotationX, RotationY, EnableDragAndDrop (for Mohamed) etc. blocks
+Other contributors that help Gordon (Salman, Aquib, Srikar, Cttricks, Nishyanth & Mohamed ( Creator of the extension Gordon's ComponentUtil drew inspiration, also creator of RepositioningTools, The EnableDragAndDrop block draw inspiration of) ) - RotationX, RotationY, EnableDragAndDrop (for Mohamed) etc. blocks
 
 Other people that I drew inspiration to make EnableDragAndDrop block (Ken)
