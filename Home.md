@@ -22,14 +22,6 @@ Issue solved in V1.5, You can use the GetComponent block for the Copy method to 
 
 To set property/enable click listener, You must type the component name you want to set property/enable click listener on
 
-The Correct Way (✅):
-
-<img src="https://raw.githubusercontent.com/bextdev/Rapu/refs/heads/main/assets/correctWay.png">
-
-The Wrong Way (❌):
-
-<img src="https://raw.githubusercontent.com/bextdev/Rapu/refs/heads/main/assets/wrongway.png">
-
 # How to copy a component using Rapu:
 
 Copying a component in Rapu is very simple! (Image here using V1 of extension)
