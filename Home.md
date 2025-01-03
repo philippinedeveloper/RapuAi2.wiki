@@ -6,6 +6,10 @@ Over 20 revisions of Rapu wiki, 7 versions of Rapu & Over 40 commits of the Rapu
 
 Rapu is an extension that uses the power of Java Reflection to copy every components shown on-screen. Can Rapu dynamically create components in the AI2 Distribution just like the DynamicComponents extension? Yes, Rapu can, Rapu can create any component available in the AI2 Distribution using the `Create` block, Rapu indeed also has functions like ClickListener & ListComponents.
 
+Rapu has tools for views such as Listeners (Click, LongClick, Focus & Touch), Setting Rotations (x/y), Elevation, Pivot (x/y), Opacity, Padding (Top/Bottom), Translations (x/y), Left & Right, Top & Bottom, Drag & Drop, Getting Parent, Getting Children. 
+
+It could also even list down components of your screen & Has functionality of copying components as I said above (no Dynamic Component extension ever did that). 
+
 # What is Java Reflection?
 
 Java Reflection is a class made by Java, that access classes, methods (purple blocks, green blocks & yellow blocks), fields (variables of class).
