@@ -52,6 +52,10 @@ Gordon Lu - Creator of ComponentUtil - RotationX, RotationY, and etc. blocks
 
 Kevin Kun - Creator of CompCreator, DragAndDropAlt - Inspired me to develop the listeners (although Focus listener drew inspiration of Gordon's ComponentUtil), GetParent & GetChildren, and EnableDragAndDrop.
 
+Evan (MIT) - He wrote the modified GetComponent block & some bits code for IsExtension
+
+Hridoy - He modified Evan's code here: [How do I get component in Java (Post 9)](https://community.appinventor.mit.edu/t/how-do-i-get-component-in-java/125378/9)
+
 Other contributors that help Gordon (Salman, Aquib, Srikar, Cttricks, Nishyanth & Mohamed ( Creator of the extension Gordon's ComponentUtil drew inspiration, also creator of RepositioningTools, The EnableDragAndDrop block draw inspiration of) ) - RotationX, RotationY, EnableDragAndDrop (for Mohamed) etc. blocks
 
 Other people that I drew inspiration to make EnableDragAndDrop block (Ken)
