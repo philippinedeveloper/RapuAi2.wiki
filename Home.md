@@ -26,16 +26,6 @@ Issue solved in V1.5, You can use the GetComponent block for the Copy method to 
 
 To set property/enable click listener, You must type the component name you want to set property/enable click listener on
 
-# How to copy a component using Rapu:
-
-Copying a component in Rapu is very simple! (Image here using V1 of extension)
-
-![](https://raw.githubusercontent.com/bextdev/Rapu/refs/heads/main/assets/howtouserapu.png)
-
-Just drag `Button1.Click()` then drag `Rapu1.Copy` then drag `VerticalArrangement1` to it also drag `get id (variable)` to id, Then Rapu will do the rest (copy the components) for you :)
-
-the additional step is you could use the `Rapu1.GetComponent` block then drag the join block and drag the text "Button" to it and the 2nd part of join, drag `get id (variable)`
-
 # Download Link
 
 [Download Rapu.aix](https://github.com/bextdev/Rapu/raw/refs/heads/main/out/ph.bxtdev.Rapu.aix)
