@@ -1,4 +1,4 @@
-# Rapu V2.0.0 is here! 🎉
+# Rapu V4.0.0 is here! 🎉
 
 Over 20 revisions of Rapu wiki, 7 versions of Rapu & Over 40 commits of the Rapu github repository in 1 day!
 
@@ -20,7 +20,7 @@ Issue solved in V1.5, You can use the GetComponent block for the Copy method to 
 
 # News (Your Favorite Blocks)
 
-## Rapu V2.0.0 is here! 🎉
+## Rapu V4.0.0 is here! 🎉
 
 # How to Set Property/Enable Click Listener
 
