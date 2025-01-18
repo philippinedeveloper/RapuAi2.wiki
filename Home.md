@@ -1,51 +1,65 @@
-# Rapu V4.0.0 is here! 🎉
+Rapu V4.0.0 is Here! 🎉
 
-Over 20 revisions of Rapu wiki, 7 versions of Rapu & Over 40 commits of the Rapu github repository in 1 day!
+Over 20 revisions of the Rapu wiki, 7 versions of Rapu, and over 40 commits to the Rapu GitHub repository in just one day!
 
-# What is Rapu?
+What is Rapu?
 
-Rapu is an extension that uses the power of Java Reflection to copy every components shown on-screen. Can Rapu dynamically create components in the AI2 Distribution just like the DynamicComponents extension? Yes, Rapu can, Rapu can create any component available in the AI2 Distribution using the `Create` block, Rapu indeed also has functions like ClickListener & ListComponents.
+Rapu is an extension that uses the power of Java Reflection to copy every component displayed on the screen. Can Rapu dynamically create components in the AI2 Distribution, just like the DynamicComponents extension? Yes, it can! Using the Create block, Rapu can create any component available in the AI2 Distribution. It also offers functions like ClickListener and ListComponents.
 
-Rapu has tools for views such as Listeners (Click, LongClick, Focus & Touch), Setting Rotations (x/y), Elevation, Pivot (x/y), Opacity, Padding (Top/Bottom), Translations (x/y), Left & Right, Top & Bottom, Drag & Drop, Getting Parent, Getting Children. 
+Key Features:
 
-It could also even list down components of your screen & Has functionality of copying components as I said above (no Dynamic Component extension ever did that). 
+Dynamic Component Creation: Create any AI2 Distribution component using the Create block.
 
-# What is Java Reflection?
+Advanced Tools for Views:
 
-Java Reflection is a class made by Java, that access classes, methods (purple blocks, green blocks & yellow blocks), fields (variables of class).
+Listeners: Click, LongClick, Focus, and Touch.
 
-Unfortunately, Rapu doesn't copy every component shown on screen as expected (What it means is Rapu copies in a way that no one expects). How? It has a list/dictionary of all components then get component's class. Since the component's class is the value of the dictionary and when you click Copy button. It copies all components shown on screen **but** It's just a blank version of all components visible in your screen.
+Property Adjustments: Set Rotations (x/y), Elevation, Pivot (x/y), Opacity, Padding (Top/Bottom), Translations (x/y), Left & Right, Top & Bottom.
 
-Issue solved in V1.5, You can use the GetComponent block for the Copy method to look like original component.
+Drag & Drop Functionality.
 
-# News (Your Favorite Blocks)
+Retrieve Parent and Children of components.
 
-## Rapu V4.0.0 is here! 🎉
+Component Listing: List all components on your screen.
 
-# How to Set Property/Enable Click Listener
+Copy Functionality: Copy components, a unique feature not available in other dynamic component extensions.
 
-To set property/enable click listener, You must type the component name you want to set property/enable click listener on
+Limitations (and Resolution):
 
-# Download Link
+Initially, Rapu didn’t copy components as expected. Instead, it created blank versions of the components visible on the screen. This was resolved in version 1.5 with the introduction of the GetComponent block, allowing the copied component to resemble the original.
+
+What is Java Reflection?
+
+Java Reflection is a feature of Java that enables the inspection and manipulation of classes, methods (purple, green, and yellow blocks), and fields (class variables). Rapu uses this capability to dynamically interact with components in ways not possible with traditional methods.
+
+Updates in Rapu V4.0.0
+
+Enhanced Blocks
+
+Set Property / Enable Click Listener:
+
+Specify the component name to set a property or enable a click listener.
+
+Download Link
 
 [Download Rapu.aix](https://github.com/bextdev/Rapu/raw/refs/heads/main/out/ph.bxtdev.Rapu.aix)
 
-# Credits
+Credits
 
-## The people that make Rapu exist
+Contributors to Rapu’s Success
 
-Kumaraswamy - Creator of Itoo - ListComponents block
+Kumaraswamy: Creator of Itoo – ListComponents block.
 
-Yusuf Cihan - Creator of DynamicComponents - Creating, Copying, and etc. blocks
+Yusuf Cihan: Creator of DynamicComponents – Blocks for creating, copying, etc.
 
-Gordon Lu - Creator of ComponentUtil - RotationX, RotationY, and etc. blocks
+Gordon Lu: Creator of ComponentUtil – Blocks for RotationX, RotationY, etc.
 
-Kevin Kun - Creator of CompCreator, DragAndDropAlt - Inspired me to develop the listeners (although Focus listener drew inspiration of Gordon's ComponentUtil), GetParent & GetChildren, and EnableDragAndDrop.
+Kevin Kun: Creator of CompCreator and DragAndDropAlt – Inspired listeners and drag-and-drop functionality.
 
-Evan (MIT) - He wrote the GetComponentByName block & some bits code for IsExtension
+Evan (MIT): Author of GetComponentByName block and code for IsExtension.
 
-Hridoy - He modified Evan's code here: [How do I get component in Java (Post 9)](https://community.appinventor.mit.edu/t/how-do-i-get-component-in-java/125378/9)
+Hridoy: Modified Evan’s code for component retrieval.
 
-Other contributors that help Gordon (Salman, Aquib, Srikar, Cttricks, Nishyanth & Mohamed ( Creator of the extension Gordon's ComponentUtil drew inspiration, also creator of RepositioningTools, The EnableDragAndDrop block draw inspiration of) ) - RotationX, RotationY, EnableDragAndDrop (for Mohamed) etc. blocks
+Other Contributors: Salman, Aquib, Srikar, Cttricks, Nishyanth, Mohamed (creator of ComponentTools & RepositioningTools, the inspiration for EnableDragAndDrop & view management functions respectively), and Ken (since his extension is an inspiration for the EnableDragAndDrop block)
 
-Other people that I drew inspiration to make EnableDragAndDrop block (Ken)
+Thank you to everyone who contributed to making Rapu a reality! 🚀
