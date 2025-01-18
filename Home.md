@@ -30,7 +30,7 @@ Java Reflection is a feature of Java that enables the inspection and manipulatio
 
 ## Download Link
 
-[[Download Rapu.aix](https://github.com/bextdev/Rapu/raw/refs/heads/main/out/ph.bxtdev.Rapu.aix)](https://github.com/bextdev/Rapu/raw/refs/heads/main/out/ph.bxtdev.Rapu.aix)
+[Download Rapu.aix](https://github.com/bextdev/Rapu/raw/refs/heads/main/out/ph.bxtdev.Rapu.aix)
 
 ## Credits
 
