@@ -1,6 +1,6 @@
 # Rapu V4.0.0 is Here! 🎉
 
-Over 20 revisions of the Rapu wiki, 7 versions of Rapu, and over 40 commits to the Rapu GitHub repository in just one day!
+Over 40 revisions of the Rapu wiki, 30 versions of Rapu, and over 80 commits to the Rapu GitHub repository!
 
 ## What is Rapu?
 
