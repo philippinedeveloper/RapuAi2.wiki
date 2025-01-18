@@ -19,7 +19,7 @@ Rapu is an extension that uses the power of **Java Reflection** to copy every co
 
 ### Limitations (and Resolution)
 
-Initially, Rapu didn’t copy components as expected. Instead, it created blank versions of the components visible on the screen. This was resolved in version 1.5 with the introduction of the `GetComponent` block, allowing the copied component to resemble the original.
+Initially, Rapu didn’t copy components as expected. Instead, it created blank versions of the components visible on the screen. This was resolved in version 1.5 with the `GetComponent` block, allowing the copied component to resemble the original, Although GetComponent is released beforehand for Create block, intended for both Copy & Create.
 
 ## What is Java Reflection?
 
